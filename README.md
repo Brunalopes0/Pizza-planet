@@ -2,10 +2,10 @@
 
 Landing page de uma pizzaria fictícia, desenvolvida para praticar e demonstrar conhecimentos em desenvolvimento web.
 
-##Tecnologias utilizadas
+## Tecnologias utilizadas
 - HTML5
 - CSS3
-##Sobre o projeto
+## Sobre o projeto
 O projeto consiste em uma landing page moderna e responsiva para uma pizzaria, contendo:
 - Página inicial
 - Seção de promoções
@@ -20,7 +20,7 @@ O projeto consiste em uma landing page moderna e responsiva para uma pizzaria, c
 Praticar desenvolvimento front-end, estruturação de páginas, estilização com CSS.
 
 ## Projeto
-link: https://brunalopes0.github.io/Pizzaria/
+link: https://brunalopes0.github.io/Pizza-planet/
 
 ## Desenvolvido por
 
